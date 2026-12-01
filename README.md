@@ -8,10 +8,9 @@
 
 Built at GDG Build with AI × Hacktoberfest 2026 (Virginia Tech) for the **AI for Housing** challenge.
 
-- **Demo video (2 min):** _add link_
-- **Live site:** _add link, or delete this line_
-- **Tracks:** _the one MLH track you picked_ · GDG Best Overall AI for Housing
-- **Team:** _add names_
+
+
+- **Team:** Jake Coble, Janberk san
 
 <!-- Screenshot: in GitHub's web editor, drag a screenshot of the map onto this line. GitHub uploads it and inserts the image link. -->
 
